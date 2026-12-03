@@ -4,6 +4,9 @@
 `main` — doim ishlaydigan holat. Unga to'g'ridan-to'g'ri push qilinmaydi: har bir o'zgarish
 alohida branch → Pull Request → ikkinchi kishi ko'rib chiqadi → merge.
 
+> Repo private va bepul tarifda bo'lgani uchun GitHub bu qoidani texnik jihatdan majburlamaydi —
+> u **kelishuv** asosida ishlaydi. Ikkalamiz ham unga amal qilamiz.
+
 ## 2. Ish tartibi
 ```bash
 git checkout main
