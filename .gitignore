@@ -1,0 +1,42 @@
+# bog'liqliklar
+/node_modules
+/.pnp
+.pnp.*
+
+# test
+/coverage
+
+# next.js / build
+/.next/
+/out/
+/build
+/dist
+
+# tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+*.pem
+
+# loglar
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# maxfiy sozlamalar — hech qachon repozitoriyaga tushmaydi
+.env*
+!.env.example
+
+# muharrir sozlamalari
+.idea/
+.vscode/*
+!.vscode/extensions.json
