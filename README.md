@@ -23,8 +23,9 @@ cp .env.example .env.local   # haqiqiy qiymatlarni o'zingiz kiriting
 ```
 
 ## Birgalikda ishlash
-Qisqacha: `main` ga to'g'ridan-to'g'ri push qilinmaydi — har bir ish alohida branch va Pull Request orqali.
+Qisqacha: `main` himoyalangan — har bir ish alohida branch va Pull Request orqali, ikkinchi kishi tasdiqlagach merge.
 To'liq tartib: [YORIQNOMA.md](YORIQNOMA.md).
 
 ## Maxfiylik
+Repo **ochiq (public)**: kod va tarix hammaga ko'rinadi.
 Parollar, kalitlar, `.env` fayllar va shaxsiy ma'lumotlar **hech qachon** repozitoriyaga tushmaydi.

@@ -4,8 +4,9 @@
 `main` — doim ishlaydigan holat. Unga to'g'ridan-to'g'ri push qilinmaydi: har bir o'zgarish
 alohida branch → Pull Request → ikkinchi kishi ko'rib chiqadi → merge.
 
-> Repo private va bepul tarifda bo'lgani uchun GitHub bu qoidani texnik jihatdan majburlamaydi —
-> u **kelishuv** asosida ishlaydi. Ikkalamiz ham unga amal qilamiz.
+> Bu qoidani GitHub majburlaydi ("main himoyasi" ruleset): `main` ga push, force-push va uni o'chirish
+> taqiqlangan; merge uchun **ikkinchi kishining tasdig'i** va barcha izohlar hal qilingan bo'lishi shart.
+> Qoida repo egasiga ham amal qiladi — o'z PR ingizni o'zingiz tasdiqlay olmaysiz.
 
 ## 2. Ish tartibi
 ```bash
@@ -45,7 +46,12 @@ Raqam — issue raqami.
 - Belgilar: `vazifa`, `xato`, `muhim`, `muhokama`, `hujjat`, `dizayn`, `baza`.
 
 ## 7. Maxfiylik
+**Repo ochiq (public)** — kodni va butun commit tarixini istalgan kishi ko'ra oladi.
+
 - `.env*` fayllar `.gitignore` da — faqat `.env.example` (qiymatsiz) repozitoriyada.
+- Haqiqiy shaxsiy ma'lumotlar (F.I.Sh., telefon, JSHSHIR va h.k.) repozitoriyaga qo'yilmaydi — test uchun faqat to'qima ma'lumot.
+- GitHub **push protection** yoqilgan: ma'lum turdagi kalit/tokenlarni push qilishga urinish bloklanadi.
+  Bu yordamchi vosita, kafolat emas — o'zingiz ehtiyot bo'ling.
 - Parol yoki kalit tasodifan push qilinsa: darhol xabar bering va o'sha parol/kalitni **almashtiring**
   (tarixdan o'chirish yetarli emas).
 
